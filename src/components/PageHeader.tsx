@@ -19,18 +19,21 @@ export default function PageHeader({
 }: PageHeaderProps) {
   const themeStyles = {
     stone: {
+      bg: 'bg-[#EAE6DD]',
       border: 'border-ink/10',
       badge: 'text-bronze-antique border-bronze-antique/40',
       line: 'bg-bronze-antique/40',
       tagline: 'text-ink',
     },
     unani: {
+      bg: 'bg-[#ECEFE6]',
       border: 'border-olive-muted/20',
       badge: 'text-olive-muted border-olive-muted/40',
       line: 'bg-olive-muted',
       tagline: 'text-ink',
     },
     genomics: {
+      bg: 'bg-[#E6ECF2]',
       border: 'border-slate-cool/20',
       badge: 'text-slate-cool border-slate-cool/40',
       line: 'bg-slate-cool',
@@ -41,7 +44,7 @@ export default function PageHeader({
   const selected = themeStyles[theme];
 
   return (
-    <section className={`pt-32 pb-16 md:pt-40 md:pb-24 border-b ${selected.border} relative overflow-hidden bg-stone-warm`}>
+    <section className={`pt-32 pb-16 md:pt-40 md:pb-24 border-b ${selected.border} ${selected.bg} relative overflow-hidden`}>
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="max-w-4xl">
           {eyebrow && (

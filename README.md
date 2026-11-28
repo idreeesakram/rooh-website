@@ -11,7 +11,7 @@ A contemporary web application for **ROOH Health & Wellness Centre** based in Ro
 
 1. **Unani Medicine & Regimental Therapy (Ilaj Bit Tadbeer):**
    - Headed by **Dr. Omme Salma** (Senior Unani Physician & Clinical Director).
-   - Humoral balance (*Mizaj*) and therapeutic protocols: Cupping (*Hijama* — wet, dry, fire), Restorative Massage (*Dalk*), Steam & Hydrotherapy (*Hammam*), Leech Therapy (*Irsal-e-Alaq*), and Herbal Formulations.
+   - Humoral balance (*Mizaj*) and therapeutic protocols: Cupping (*Hijama* — wet, dry, fire), Restorative Massage (*Dalak*), Steam & Hydrotherapy (*Hammam*), Leech Therapy (*Irsal-e-Alaq*), and Herbal Formulations.
    - Tagline: *"Nature Inspired Wellness"*.
 
 2. **Preventive Genomic Wellness:**
@@ -59,7 +59,7 @@ npm run start
 ---
 
 ## Centre Location & Contact
-- **Address:** ROOH Health & Wellness Centre, At SK's Hospital, Royapettah, Chennai, Tamil Nadu, India
+- **Address:** ROOH Health & Wellness Centre, #36, Jani Jehan Khan Road, Royapettah, Chennai - 600014, Tamil Nadu, India
 - **Google Maps:** [https://maps.app.goo.gl/16sY2DAWQcY9Jy3E8](https://maps.app.goo.gl/16sY2DAWQcY9Jy3E8)
 - **WhatsApp:** [+91 75399 01962](https://wa.me/91753901962)
 - **Primary CTA Consultation:** [https://wa.me/message/EQJE2OGUSFBPE1](https://wa.me/message/EQJE2OGUSFBPE1)

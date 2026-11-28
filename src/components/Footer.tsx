@@ -40,18 +40,26 @@ export default function Footer() {
             <div className="mt-8 text-xs text-charcoal/80 space-y-2.5">
               <div className="flex items-start gap-2.5">
                 <MapPin size={15} className="text-bronze-antique shrink-0 mt-0.5" />
-                <a
-                  href="https://maps.app.goo.gl/16sY2DAWQcY9Jy3E8"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-ink hover:underline"
-                >
-                  At SK&apos;s Hospital, Royapettah, Chennai, Tamil Nadu, India
-                </a>
+                <div>
+                  <strong className="block text-ink font-medium">ROOH Health &amp; Wellness Centre</strong>
+                  <a
+                    href="https://maps.app.goo.gl/16sY2DAWQcY9Jy3E8"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-ink hover:underline text-charcoal block mt-0.5"
+                  >
+                    #36, Jani Jehan Khan Road, Royapettah, Chennai, Tamil Nadu &ndash; 600014.
+                  </a>
+                </div>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone size={15} className="text-bronze-antique shrink-0" />
-                <span>Desk: <a href="tel:04428481343" className="hover:text-ink underline">044 2848 1343</a></span>
+                <span>
+                  Desk:{' '}
+                  <a href="tel:+917539901962" className="hover:text-ink underline">
+                    +91 75399 01962
+                  </a>
+                </span>
               </div>
               <div className="flex items-center gap-2.5">
                 <WhatsAppIcon className="w-3.5 h-3.5 text-bronze-antique shrink-0" />

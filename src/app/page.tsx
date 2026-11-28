@@ -48,12 +48,12 @@ export default function AboutPage() {
                   <div className="mt-1 tracking-wider uppercase text-[10px]">Unani &amp; Genomics</div>
                 </div>
                 <div>
-                  <div className="font-serif text-2xl font-light text-ink">SK&apos;s Hospital</div>
-                  <div className="mt-1 tracking-wider uppercase text-[10px]">Royapettah, Chennai</div>
+                  <div className="font-serif text-2xl font-light text-ink">Royapettah Centre</div>
+                  <div className="mt-1 tracking-wider uppercase text-[10px]">#36, Jani Jehan Khan Rd</div>
                 </div>
                 <div>
                   <div className="font-serif text-2xl font-light text-ink">Regimental</div>
-                  <div className="mt-1 tracking-wider uppercase text-[10px]">Hijama &bull; Hammam &bull; Dalk</div>
+                  <div className="mt-1 tracking-wider uppercase text-[10px]">Hijama &bull; Hammam &bull; Dalak</div>
                 </div>
               </div>
             </div>
@@ -75,7 +75,7 @@ export default function AboutPage() {
                       Authentic ROOH Facility
                     </div>
                     <div className="font-serif text-sm tracking-wide">
-                      Reception &amp; Consultation Suite at SK&apos;s Hospital
+                      Reception &amp; Consultation Suite &bull; Royapettah
                     </div>
                   </div>
                 </div>
@@ -85,8 +85,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* The Two Distinct Pillars Section */}
-      <section className="py-20 sm:py-28 bg-chalk border-b border-ink/10">
+      {/* The Two Distinct Pillars Section (Color Blocked Panels) */}
+      <section className="py-20 sm:py-28 bg-[#F2EFE8] border-b border-ink/10">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <SectionHeading
             eyebrow="The Two Pillars"
@@ -96,14 +96,14 @@ export default function AboutPage() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14">
-            {/* Pillar 1: Unani Medicine */}
-            <div className="group flex flex-col justify-between bg-stone-warm/50 border border-olive-muted/20 p-8 sm:p-10 transition-all duration-300 hover:border-olive-muted">
+            {/* Pillar 1: Unani Medicine (Olive Color Block) */}
+            <div className="group flex flex-col justify-between bg-[#EBF0E6] border border-[#737A62]/35 p-8 sm:p-10 shadow-sm transition-all duration-300 hover:border-olive-deep hover:shadow-md">
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-full bg-olive-muted/15 flex items-center justify-center text-olive-muted">
+                  <div className="w-12 h-12 rounded-full bg-[#737A62]/20 flex items-center justify-center text-olive-deep">
                     <Sparkles size={22} />
                   </div>
-                  <span className="text-[11px] uppercase tracking-widest text-olive-muted font-medium border border-olive-muted/30 px-3 py-1">
+                  <span className="text-[11px] uppercase tracking-widest text-olive-deep font-semibold border border-[#737A62]/40 bg-white/60 px-3 py-1">
                     Traditional Healing
                   </span>
                 </div>
@@ -113,7 +113,7 @@ export default function AboutPage() {
                 </h3>
 
                 <p className="text-sm sm:text-base text-charcoal font-sans leading-relaxed mb-6">
-                  Grounded in centuries-old humoral balance (Mizaj) and regimental protocols (Ilaj Bit Tadbeer). We provide therapeutic Hijama (wet, dry, and fire cupping), restorative Dalk massage, traditional Hammam hydrotherapy, and personalized botanical care.
+                  Grounded in centuries-old humoral balance (Mizaj) and regimental protocols (Ilaj Bit Tadbeer). We provide therapeutic Hijama (wet, dry, and fire cupping), restorative Dalak massage, traditional Hammam hydrotherapy, and personalized botanical care.
                 </p>
 
                 <ul className="space-y-2.5 text-xs sm:text-sm text-charcoal font-sans mb-8">
@@ -123,7 +123,7 @@ export default function AboutPage() {
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-olive-muted" />
-                    <span>Therapeutic Bodywork: Dalk massage &amp; joint mobilization</span>
+                    <span>Therapeutic Bodywork: Dalak massage &amp; joint mobilization</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-olive-muted" />
@@ -132,10 +132,10 @@ export default function AboutPage() {
                 </ul>
               </div>
 
-              <div className="pt-6 border-t border-ink/10 flex items-center justify-between">
+              <div className="pt-6 border-t border-olive-muted/20 flex items-center justify-between">
                 <Link
                   href="/unani"
-                  className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink group-hover:text-olive-deep transition-colors"
+                  className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-olive-deep group-hover:text-ink transition-colors"
                 >
                   <span>Explore Unani Regimens</span>
                   <ArrowUpRight size={16} />
@@ -144,14 +144,14 @@ export default function AboutPage() {
               </div>
             </div>
 
-            {/* Pillar 2: Genomic Wellness */}
-            <div className="group flex flex-col justify-between bg-stone-warm/50 border border-slate-cool/20 p-8 sm:p-10 transition-all duration-300 hover:border-slate-cool">
+            {/* Pillar 2: Genomic Wellness (Slate Mineral Color Block) */}
+            <div className="group flex flex-col justify-between bg-[#E8EEF3] border border-[#65798A]/35 p-8 sm:p-10 shadow-sm transition-all duration-300 hover:border-slate-deep hover:shadow-md">
               <div>
                 <div className="flex items-center justify-between mb-6">
-                  <div className="w-12 h-12 rounded-full bg-slate-cool/15 flex items-center justify-center text-slate-cool">
+                  <div className="w-12 h-12 rounded-full bg-[#65798A]/20 flex items-center justify-center text-slate-deep">
                     <Dna size={22} />
                   </div>
-                  <span className="text-[11px] uppercase tracking-widest text-slate-cool font-medium border border-slate-cool/30 px-3 py-1">
+                  <span className="text-[11px] uppercase tracking-widest text-slate-deep font-semibold border border-[#65798A]/40 bg-white/60 px-3 py-1">
                     Contemporary Science
                   </span>
                 </div>
@@ -180,10 +180,10 @@ export default function AboutPage() {
                 </ul>
               </div>
 
-              <div className="pt-6 border-t border-ink/10 flex items-center justify-between">
+              <div className="pt-6 border-t border-slate-cool/20 flex items-center justify-between">
                 <Link
                   href="/genomics"
-                  className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink group-hover:text-slate-deep transition-colors"
+                  className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-slate-deep group-hover:text-ink transition-colors"
                 >
                   <span>Explore Genomic Testing</span>
                   <ArrowUpRight size={16} />
@@ -195,18 +195,19 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Clinic Environment Preview Section */}
-      <section className="py-20 sm:py-28 bg-stone-warm border-b border-ink/10">
+      {/* Clinic Environment Preview Section (High Contrast Sanctuary Panel) */}
+      <section className="py-20 sm:py-28 bg-[#181B19] text-chalk border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
             <SectionHeading
               eyebrow="Clinical Environment"
               title="A Dedicated Sanctuary for Healing"
-              subtitle="Tour the private consultation suites, specialized therapy beds with mood lighting, cedar sauna, and hydrotherapy amenities at SK's Hospital, Royapettah."
+              subtitle="Tour the private consultation suites, specialized therapy beds with mood lighting, cedar sauna, and hydrotherapy amenities at ROOH Health & Wellness Centre, Royapettah."
+              className="text-chalk [&_h2]:text-chalk [&_p]:text-chalk/80"
             />
             <Link
               href="/gallery"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink hover:text-charcoal transition-colors self-start pb-1 border-b border-ink"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-chalk hover:text-bronze-light transition-colors self-start pb-1 border-b border-chalk/40"
             >
               <span>View Full Gallery</span>
               <ArrowUpRight size={15} />
@@ -242,8 +243,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Physician & Clinical Leadership Section - Dr. Omme Salma */}
-      <section className="py-20 sm:py-28 bg-chalk border-b border-ink/10">
+      {/* Physician & Clinical Leadership Section - Dr. Omme Salma (Warm Linen Block) */}
+      <section className="py-20 sm:py-28 bg-[#EAE4D7] border-b border-ink/10">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <SectionHeading
             eyebrow="Clinical Leadership"
@@ -254,43 +255,43 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
             {/* Dr. Omme Salma Profile Card */}
-            <div className="border border-ink/15 p-8 bg-stone-warm/30 flex flex-col justify-between">
+            <div className="border border-bronze-antique/30 p-8 sm:p-10 bg-[#FAF9F5] shadow-sm flex flex-col justify-between">
               <div>
                 <div className="flex items-start justify-between mb-4">
-                  <div className="w-12 h-12 rounded-full bg-ink/10 flex items-center justify-center text-ink">
+                  <div className="w-12 h-12 rounded-full bg-olive-muted/15 flex items-center justify-center text-olive-deep">
                     <UserCheck size={24} />
                   </div>
-                  <span className="text-[10px] uppercase tracking-widest text-charcoal/70 border border-ink/20 px-2 py-0.5">
-                    Clinical Leadership
+                  <span className="text-[10px] uppercase tracking-widest text-charcoal/80 border border-ink/20 px-2.5 py-1 bg-white font-medium">
+                    Clinical Director
                   </span>
                 </div>
                 <h3 className="font-serif text-3xl font-light text-ink tracking-tight mb-1">
                   Dr. Omme Salma
                 </h3>
-                <p className="text-xs uppercase tracking-widest text-bronze-antique font-medium mb-4">
+                <p className="text-xs uppercase tracking-widest text-bronze-antique font-semibold mb-4">
                   Physician &amp; Head of Clinic &bull; ROOH Health &amp; Wellness
                 </p>
                 <p className="text-sm font-sans text-charcoal leading-relaxed mb-4">
                   Leading ROOH with a steadfast dedication to authentic Unani medicine and preventive wellness. Dr. Omme Salma personally oversees all patient constitutional assessments (Mizaj), preliminary evaluations for regimental procedures, and individualized longevity programs.
                 </p>
                 <p className="text-sm font-sans text-charcoal leading-relaxed">
-                  Every regimental protocol—from Hijama (cupping) and therapeutic Dalk massage to hydrotherapy and genomic wellness consultations—is conducted under her clinical guidance and strict hygienic standards.
+                  Every regimental protocol—from Hijama (cupping) and therapeutic Dalak massage to hydrotherapy and genomic wellness consultations—is conducted under her clinical guidance and strict hygienic standards.
                 </p>
               </div>
-              <div className="mt-8 pt-4 border-t border-ink/10 flex items-center justify-between text-xs text-charcoal/70">
-                <span>SK&apos;s Hospital, Royapettah, Chennai</span>
-                <span className="font-medium text-ink">Consultation by Appointment</span>
+              <div className="mt-8 pt-4 border-t border-ink/10 flex items-center justify-between text-xs text-charcoal">
+                <span className="font-medium text-ink">#36, Jani Jehan Khan Road, Royapettah, Chennai &ndash; 600014.</span>
+                <span className="font-medium text-olive-deep">Consultation by Appointment</span>
               </div>
             </div>
 
             {/* Dr. Salma's Consultation Suite Card */}
-            <div className="border border-ink/15 p-8 bg-stone-warm/30 flex flex-col justify-between">
+            <div className="border border-ink/15 p-8 sm:p-10 bg-[#FAF9F5] shadow-sm flex flex-col justify-between">
               <div>
                 <div className="flex items-start justify-between mb-4">
-                  <span className="text-[10px] font-sans uppercase tracking-[0.2em] text-bronze-antique font-medium">
+                  <span className="text-[10px] font-sans uppercase tracking-[0.2em] text-bronze-antique font-semibold">
                     Consultation Environment
                   </span>
-                  <span className="text-[10px] uppercase tracking-widest text-charcoal/70 border border-ink/20 px-2 py-0.5">
+                  <span className="text-[10px] uppercase tracking-widest text-charcoal/80 border border-ink/20 px-2.5 py-1 bg-white font-medium">
                     Authentic Facility
                   </span>
                 </div>
@@ -310,39 +311,45 @@ export default function AboutPage() {
                   A tranquil clinical space designed for thorough patient evaluations, vital health assessments, and confidential discussions regarding constitutional balance and preventive health goals.
                 </p>
               </div>
-              <div className="mt-6 pt-4 border-t border-ink/10 text-xs text-charcoal/70">
-                Suite 01 &bull; Clinical Consultation Wing
+              <div className="mt-6 pt-4 border-t border-ink/10 text-xs text-charcoal/80 flex items-center justify-between">
+                <span>Suite 01 &bull; Clinical Consultation Wing</span>
+                <span className="font-mono text-ink">Royapettah, Chennai</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Editorial Call to Action */}
-      <section className="py-20 sm:py-24 bg-stone-warm">
+      {/* Editorial Call to Action (Deep Obsidian Block) */}
+      <section className="py-20 sm:py-24 bg-[#181D17] text-chalk border-t border-white/10">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <span className="text-[11px] font-sans font-medium uppercase tracking-[0.25em] text-bronze-antique mb-4 block">
+          <span className="text-[11px] font-sans font-medium uppercase tracking-[0.25em] text-bronze-light mb-4 block">
             Begin Your Wellness Journey
           </span>
-          <h2 className="font-serif text-3xl sm:text-5xl font-light text-ink tracking-tight mb-6">
+          <h2 className="font-serif text-3xl sm:text-5xl font-light text-chalk tracking-tight mb-6">
             Consult With Dr. Omme Salma
           </h2>
-          <p className="text-base sm:text-lg text-charcoal font-sans max-w-xl mx-auto mb-10 leading-relaxed">
+          <p className="text-base sm:text-lg text-chalk/80 font-sans max-w-xl mx-auto mb-10 leading-relaxed">
             Whether seeking therapeutic regimental treatments for physical relief or preventive genomic insights for lifelong vitality, we welcome you to our Royapettah centre.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button
               href="https://wa.me/message/EQJE2OGUSFBPE1"
               target="_blank"
               rel="noopener noreferrer"
-              variant="primary"
+              variant="olive"
               size="lg"
-              className="flex items-center gap-2"
+              className="w-full sm:w-auto flex items-center justify-center gap-2"
             >
               <WhatsAppIcon className="w-4 h-4" />
               <span>Book a Session on WhatsApp</span>
             </Button>
-            <Button href="/contact" variant="secondary" size="lg">
+            <Button
+              href="/contact"
+              variant="outline-chalk"
+              size="lg"
+              className="w-full sm:w-auto text-center"
+            >
               Contact &amp; Location
             </Button>
           </div>

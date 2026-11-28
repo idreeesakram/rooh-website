@@ -18,13 +18,13 @@ const faqs: FAQItem[] = [
     category: 'general',
     question: 'Where is ROOH Health and Wellness located in Chennai?',
     answer:
-      'ROOH is located inside SK’s Hospital on Royapettah High Road, Royapettah, Chennai, Tamil Nadu. The clinic features dedicated private consultation rooms, regimental therapy suites, a cedar wood sauna cabin, and hydrotherapy facilities.',
+      'ROOH Health & Wellness Centre is located at #36, Jani Jehan Khan Road, Royapettah, Chennai, Tamil Nadu – 600014. The centre features dedicated private consultation rooms, regimental therapy suites, a cedar wood sauna cabin, and hydrotherapy facilities.',
   },
   {
     category: 'general',
     question: 'How do I book an initial consultation or therapy session?',
     answer:
-      'Appointments are booked in advance by calling our clinic reception at 044 2848 1343, messaging our official WhatsApp Business line at +91 75399 01962, or by submitting an enquiry on our Contact page. Because every treatment is tailored to individual constitution, all regimental therapies are preceded by a clinical evaluation by Dr. Omme Salma.',
+      'Appointments are booked in advance by calling or messaging our official WhatsApp line at +91 75399 01962, or by submitting an enquiry on our Contact page. Because every treatment is tailored to individual constitution, all regimental therapies are preceded by a clinical evaluation by Dr. Omme Salma.',
   },
   {
     category: 'general',
@@ -38,7 +38,7 @@ const faqs: FAQItem[] = [
     category: 'unani',
     question: 'What is Ilaj Bit Tadbeer (Regimental Therapy)?',
     answer:
-      'Ilaj Bit Tadbeer is the Unani medical branch of non-pharmacological detoxification and restorative physical therapies. It encompasses procedures like Hijama (cupping), Dalk (therapeutic massage), Hammam (bath and sauna), and Riyazat (exercise regimens) designed to eliminate morbid humours and stimulate the body’s innate self-healing vitality (Tabiyat).',
+      'Ilaj Bit Tadbeer is the Unani medical branch of non-pharmacological detoxification and restorative physical therapies. It encompasses procedures like Hijama (cupping), Dalak (therapeutic massage), Hammam (bath and sauna), and Riyazat (exercise regimens) designed to eliminate morbid humours and stimulate the body’s innate self-healing vitality (Tabiyat).',
   },
   {
     category: 'unani',

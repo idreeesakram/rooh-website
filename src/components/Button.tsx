@@ -5,7 +5,7 @@ interface ButtonProps {
   children: React.ReactNode;
   href?: string;
   onClick?: () => void;
-  variant?: 'primary' | 'secondary' | 'olive' | 'slate' | 'ghost';
+  variant?: 'primary' | 'secondary' | 'olive' | 'slate' | 'ghost' | 'outline-chalk';
   size?: 'sm' | 'md' | 'lg';
   className?: string;
   type?: 'button' | 'submit' | 'reset';
@@ -46,6 +46,8 @@ export default function Button({
       'bg-slate-cool text-chalk hover:bg-slate-deep border border-slate-cool shadow-sm',
     ghost:
       'bg-transparent text-ink hover:text-charcoal underline underline-offset-4 decoration-ink/30 hover:decoration-ink p-0',
+    'outline-chalk':
+      'bg-transparent text-chalk border border-white/40 hover:bg-white/10 hover:border-white shadow-sm',
   };
 
   const combinedStyles = `${baseStyles} ${sizeStyles[size]} ${variantStyles[variant]} ${className}`;

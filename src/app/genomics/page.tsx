@@ -87,8 +87,8 @@ export default function GenomicsPage() {
         asideNote="Evidence-Led &bull; Preventive &bull; Actionable"
       />
 
-      {/* Hero DNA Scientific Overview */}
-      <section className="py-16 sm:py-24 bg-stone-warm border-b border-slate-cool/20">
+      {/* Hero DNA Scientific Overview (Cool Slate Stone Panel) */}
+      <section className="py-16 sm:py-24 bg-[#EAF0F4] border-b border-slate-cool/20">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
@@ -107,19 +107,19 @@ export default function GenomicsPage() {
               </p>
 
               <div className="flex flex-wrap gap-4 text-xs font-sans">
-                <div className="bg-chalk/80 border border-slate-cool/20 px-4 py-3 flex items-center gap-2">
+                <div className="bg-white/90 border border-slate-cool/30 px-4 py-3 flex items-center gap-2 shadow-2xs">
                   <ShieldCheck size={16} className="text-slate-cool" />
-                  <span>Strict Data Confidentiality &amp; Anonymity</span>
+                  <span className="text-ink font-medium">Strict Data Confidentiality &amp; Anonymity</span>
                 </div>
-                <div className="bg-chalk/80 border border-slate-cool/20 px-4 py-3 flex items-center gap-2">
+                <div className="bg-white/90 border border-slate-cool/30 px-4 py-3 flex items-center gap-2 shadow-2xs">
                   <FileCheck size={16} className="text-slate-cool" />
-                  <span>Certified High-Resolution Sequencing</span>
+                  <span className="text-ink font-medium">Certified High-Resolution Sequencing</span>
                 </div>
               </div>
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative aspect-square w-full overflow-hidden border border-slate-cool/30 shadow-sm bg-chalk">
+              <div className="relative aspect-square w-full overflow-hidden border border-slate-cool/30 shadow-sm bg-white">
                 <Image
                   src="/assets/genomics/stock-images/laboratory-sample-pipetting.jpg"
                   alt="Precision laboratory sample handling and scientific pipetting"
@@ -127,8 +127,8 @@ export default function GenomicsPage() {
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
-                <div className="absolute bottom-3 left-3 right-3 bg-ink/90 p-3 text-chalk text-[11px] backdrop-blur-sm">
-                  <span className="uppercase tracking-widest text-slate-light block text-[10px]">
+                <div className="absolute bottom-3 left-3 right-3 bg-ink/90 p-3.5 text-chalk text-[11px] backdrop-blur-sm border border-white/10">
+                  <span className="uppercase tracking-widest text-slate-light block text-[10px] mb-0.5">
                     Laboratory Rigour
                   </span>
                   High-throughput genomic sequencing with strict quality control.
@@ -139,8 +139,8 @@ export default function GenomicsPage() {
         </div>
       </section>
 
-      {/* Focus Areas (Nutrigenomics, Fitness, Preventive) */}
-      <section className="py-20 sm:py-28 bg-chalk border-b border-ink/10">
+      {/* Focus Areas (Nutrigenomics, Fitness, Preventive) (Cool Mineral Canvas) */}
+      <section className="py-20 sm:py-28 bg-[#DEE7ED] border-b border-ink/10">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <SectionHeading
             eyebrow="Key Disciplines"
@@ -156,7 +156,7 @@ export default function GenomicsPage() {
               return (
                 <div
                   key={idx}
-                  className="bg-stone-warm/40 border border-ink/10 flex flex-col justify-between overflow-hidden group hover:border-slate-cool transition-colors duration-300"
+                  className="bg-[#FAFBFD] border border-slate-cool/25 shadow-sm flex flex-col justify-between overflow-hidden group hover:border-slate-deep hover:shadow-md transition-all duration-300"
                 >
                   <div>
                     <div className="relative aspect-[16/10] w-full overflow-hidden bg-stone-warm">
@@ -167,13 +167,13 @@ export default function GenomicsPage() {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 768px) 100vw, 33vw"
                       />
-                      <div className="absolute top-2.5 left-2.5 bg-ink/80 text-chalk text-[10px] uppercase tracking-wider px-2.5 py-1 backdrop-blur-sm flex items-center gap-1.5">
+                      <div className="absolute top-2.5 left-2.5 bg-ink/80 text-chalk text-[10px] uppercase tracking-wider px-2.5 py-1 backdrop-blur-sm flex items-center gap-1.5 border border-white/10">
                         <Icon size={12} className="text-slate-light" />
                         <span>{pillar.subtitle}</span>
                       </div>
                     </div>
 
-                    <div className="p-6">
+                    <div className="p-6 sm:p-8">
                       <h3 className="font-serif text-2xl font-light text-ink tracking-tight mb-3">
                         {pillar.title}
                       </h3>
@@ -194,7 +194,7 @@ export default function GenomicsPage() {
                     </div>
                   </div>
 
-                  <div className="p-6 pt-0">
+                  <div className="p-6 sm:p-8 pt-0">
                     <Button
                       href="/contact"
                       variant="secondary"
@@ -211,31 +211,31 @@ export default function GenomicsPage() {
         </div>
       </section>
 
-      {/* The 4-Step Patient Journey */}
-      <section className="py-20 sm:py-24 bg-stone-warm border-b border-ink/10">
+      {/* The 4-Step Patient Journey (Deep Navy Science Block) */}
+      <section className="py-20 sm:py-26 bg-[#162029] text-chalk border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <SectionHeading
             eyebrow="The Protocol"
             title="The Patient Journey"
             subtitle="From painless sample collection to actionable lifestyle strategy, our process is clear, confidential, and physician-supported."
             theme="genomics"
-            className="mb-16"
+            className="mb-16 text-chalk [&_h2]:text-chalk [&_p]:text-chalk/80"
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {processSteps.map((step) => (
               <div
                 key={step.step}
-                className="bg-chalk/70 border border-slate-cool/20 p-6 flex flex-col justify-between"
+                className="bg-[#1D2B37] border border-white/10 p-6 sm:p-8 flex flex-col justify-between shadow-sm hover:border-slate-light/40 transition-colors"
               >
                 <div>
-                  <span className="font-serif text-4xl text-slate-cool/50 block mb-4 font-light">
+                  <span className="font-serif text-5xl text-slate-light/40 block mb-4 font-light">
                     {step.step}
                   </span>
-                  <h4 className="font-serif text-xl font-light text-ink tracking-tight mb-2">
+                  <h4 className="font-serif text-xl font-light text-chalk tracking-tight mb-2">
                     {step.title}
                   </h4>
-                  <p className="text-xs text-charcoal font-sans leading-relaxed">
+                  <p className="text-xs text-chalk/75 font-sans leading-relaxed">
                     {step.description}
                   </p>
                 </div>
@@ -245,10 +245,10 @@ export default function GenomicsPage() {
         </div>
       </section>
 
-      {/* Statutory Non-Diagnostic Notice */}
-      <section className="py-14 bg-chalk">
+      {/* Statutory Non-Diagnostic Notice (Warm Parchment Block) */}
+      <section className="py-16 bg-[#F5F2EB]">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <p className="text-xs font-sans uppercase tracking-[0.2em] text-slate-cool font-medium mb-2">
+          <p className="text-xs font-sans uppercase tracking-[0.2em] text-slate-deep font-semibold mb-2">
             Clinical Scope &amp; Transparency
           </p>
           <p className="text-sm sm:text-base text-charcoal font-sans max-w-2xl mx-auto leading-relaxed">

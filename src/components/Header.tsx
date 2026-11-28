@@ -155,7 +155,7 @@ export default function Header() {
               <span>Book a Session on WhatsApp</span>
             </Button>
             <div className="text-xs text-charcoal text-center tracking-wide">
-              SK&apos;s Hospital, Royapettah, Chennai &bull; +91 75399 01962
+              ROOH Health &amp; Wellness Centre &bull; #36, Jani Jehan Khan Road, Royapettah, Chennai &ndash; 600014.
             </div>
           </div>
         </div>

@@ -47,7 +47,7 @@ export default function ContactPage() {
                   Visit Our Royapettah Sanctuary
                 </h2>
                 <p className="text-sm text-charcoal font-sans leading-relaxed mb-8">
-                  Located within SK&apos;s Hospital in central Chennai, our facility features dedicated consultation suites, private therapy rooms, and specialized bath facilities.
+                  Located at #36, Jani Jehan Khan Road in Royapettah, central Chennai, our facility features dedicated consultation suites, private therapy rooms, and specialized bath facilities.
                 </p>
 
                 {/* Direct WhatsApp Quick Booking Banner */}
@@ -81,11 +81,9 @@ export default function ContactPage() {
                   <div className="flex items-start gap-4 p-5 bg-stone-warm/40 border border-ink/10">
                     <MapPin size={20} className="text-bronze-antique shrink-0 mt-1" />
                     <div>
-                      <strong className="block text-sm font-medium text-ink">Clinic Address</strong>
+                      <strong className="block text-sm font-medium text-ink">ROOH Health &amp; Wellness Centre</strong>
                       <p className="text-xs text-charcoal font-sans mt-1 leading-relaxed">
-                        ROOH Health &amp; Wellness <br />
-                        At SK&apos;s Hospital, Royapettah High Road, <br />
-                        Royapettah, Chennai &ndash; 600014, Tamil Nadu, India
+                        #36, Jani Jehan Khan Road, Royapettah, Chennai, Tamil Nadu &ndash; 600014.
                       </p>
                       <a
                         href="https://maps.app.goo.gl/16sY2DAWQcY9Jy3E8"
@@ -103,7 +101,14 @@ export default function ContactPage() {
                     <div>
                       <strong className="block text-sm font-medium text-ink">Telephone &amp; WhatsApp</strong>
                       <p className="text-xs text-charcoal font-sans mt-1 leading-relaxed">
-                        Direct Desk: <a href="tel:04428481343" className="hover:text-ink underline">044 2848 1343</a> <br />
+                        Appointments &amp; Direct Desk:{' '}
+                        <a
+                          href="tel:+917539901962"
+                          className="hover:text-ink underline font-medium text-ink"
+                        >
+                          +91 75399 01962
+                        </a>{' '}
+                        <br />
                         WhatsApp Business:{' '}
                         <a
                           href="https://wa.me/91753901962"
@@ -157,7 +162,7 @@ export default function ContactPage() {
                 <span className="font-semibold text-ink uppercase tracking-wider block mb-1">
                   Appointment Protocol
                 </span>
-                All regimental procedures (Hijama, Dalk, Hammam) require an initial physician consultation with Dr. Omme Salma to determine constitutional readiness and clinical suitability.
+                All regimental procedures (Hijama, Dalak, Hammam) require an initial physician consultation with Dr. Omme Salma to determine constitutional readiness and clinical suitability.
               </div>
             </div>
 
@@ -320,30 +325,30 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Location & Directions Map Placeholder */}
-          <div className="mt-20 border border-ink/15 bg-stone-warm/50 p-8 sm:p-12">
+          {/* Location & Directions Map Card */}
+          <div className="mt-20 border border-ink/15 bg-[#FAF9F5] p-8 sm:p-12 shadow-sm">
             <div className="flex flex-col md:flex-row md:items-center justify-between pb-6 border-b border-ink/10 gap-4 mb-8">
               <div>
-                <span className="text-[10px] font-sans uppercase tracking-[0.2em] text-bronze-antique font-medium block mb-1">
+                <span className="text-[10px] font-sans uppercase tracking-[0.2em] text-bronze-antique font-semibold block mb-1">
                   Wayfinding &amp; Transit
                 </span>
                 <h4 className="font-serif text-2xl font-light text-ink">
-                  Location at SK&apos;s Hospital
+                  Location &amp; Directions &bull; Royapettah
                 </h4>
               </div>
               <div className="text-xs text-charcoal font-sans">
-                Royapettah High Road &bull; Chennai &bull; Valet &amp; Patient Parking Available
+                #36, Jani Jehan Khan Road &bull; Chennai &bull; Valet &amp; Patient Parking Available
               </div>
             </div>
 
-            <div className="relative aspect-[21/9] w-full bg-stone-warm border border-ink/10 flex items-center justify-center overflow-hidden">
+            <div className="relative aspect-[21/9] w-full bg-[#EAE5D9] border border-ink/10 flex items-center justify-center overflow-hidden">
               <div className="text-center p-6 max-w-md">
                 <MapPin size={32} className="mx-auto text-bronze-antique mb-3" />
                 <h5 className="font-serif text-xl text-ink font-light mb-1">
-                  SK&apos;s Hospital Campus
+                  ROOH Health &amp; Wellness Centre
                 </h5>
                 <p className="text-xs text-charcoal font-sans leading-relaxed">
-                  Royapettah, Chennai, Tamil Nadu &ndash; 600014. Easily accessible from Mylapore, Gopalapuram, and Anna Salai.
+                  #36, Jani Jehan Khan Road, Royapettah, Chennai, Tamil Nadu &ndash; 600014. Easily accessible from Mylapore, Gopalapuram, and Anna Salai.
                 </p>
                 <div className="mt-4">
                   <a

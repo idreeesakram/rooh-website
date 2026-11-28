@@ -24,7 +24,7 @@ const galleryItems: GalleryItem[] = [
     categoryLabel: 'Reception & Entrance',
     image: '/assets/clinic/reception/reception.jpeg',
     description: 'Welcoming front desk reception with architectural lighting and comfortable patient greeting area.',
-    location: 'Ground Floor, SK\'s Hospital',
+    location: 'Ground Floor, ROOH Royapettah',
   },
   {
     id: '2',
@@ -41,8 +41,8 @@ const galleryItems: GalleryItem[] = [
     category: 'reception',
     categoryLabel: 'Reception & Entrance',
     image: '/assets/clinic/reception/rooh clinic entrance.jpeg',
-    description: '3D architectural entrance sign showcasing the clinic emblem at SK\'s Hospital, Royapettah.',
-    location: 'Main Clinic Entrance, SK\'s Hospital',
+    description: '3D architectural entrance sign showcasing the clinic emblem at ROOH Centre, Royapettah.',
+    location: 'Main Clinic Entrance, Royapettah',
   },
   {
     id: '4',
@@ -77,7 +77,7 @@ const galleryItems: GalleryItem[] = [
     category: 'therapy',
     categoryLabel: 'Therapy & Massage',
     image: '/assets/clinic/therapy-rooms/massage rooms 2.jpeg',
-    description: 'Spacious therapy suite tailored for deep-tissue Dalk massage and recovery regimens.',
+    description: 'Spacious therapy suite tailored for deep-tissue Dalak massage and recovery regimens.',
     location: 'Therapy Wing',
   },
   {
@@ -151,13 +151,13 @@ export default function GalleryPage() {
       <PageHeader
         eyebrow="Physical Spaces"
         title="Clinic Gallery &amp; Facilities"
-        description="Explore the quiet architectural elegance of ROOH at SK's Hospital, Royapettah. All photographs depict our genuine on-site treatment rooms, cedar sauna, and consultation suites."
+        description="Explore the quiet architectural elegance of ROOH Health &amp; Wellness Centre, Royapettah. All photographs depict our genuine on-site treatment rooms, cedar sauna, and consultation suites."
         theme="stone"
         asideNote="Royapettah, Chennai &bull; Real Facility Photos"
       />
 
-      {/* Gallery Filter & Grid Section */}
-      <section className="py-16 sm:py-24 bg-chalk">
+      {/* Gallery Filter & Grid Section (Contrasting Parchment Canvas) */}
+      <section className="py-16 sm:py-24 bg-[#FAF8F4]">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           {/* Category Filter Pills */}
           <div className="flex items-center gap-2 overflow-x-auto pb-4 mb-12 scrollbar-none">
@@ -267,14 +267,14 @@ export default function GalleryPage() {
         </div>
       )}
 
-      {/* Visit Invitation */}
-      <section className="py-16 bg-stone-warm border-t border-ink/10 text-center">
+      {/* Visit Invitation (Warm Linen Block) */}
+      <section className="py-16 bg-[#EAE4D7] border-t border-ink/10 text-center">
         <div className="max-w-2xl mx-auto px-6">
           <h3 className="font-serif text-2xl sm:text-3xl text-ink font-light mb-3">
             Experience the Clinic in Person
           </h3>
           <p className="text-sm text-charcoal font-sans mb-6">
-            Private consultations and facility tours are available by appointment at SK&apos;s Hospital, Royapettah, Chennai.
+            Private consultations and facility tours are available by appointment at ROOH Health &amp; Wellness Centre, #36, Jani Jehan Khan Road, Royapettah, Chennai, Tamil Nadu &ndash; 600014.
           </p>
           <Button href="/contact" variant="primary" size="md">
             Schedule a Clinic Visit
